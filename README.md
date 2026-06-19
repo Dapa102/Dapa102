@@ -1,5 +1,10 @@
+<!-- HEADER ANIMATION & BACKGROUND -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=500&lines=Hi+👋,+I'm+Dafa+Rafi;A+Passionate+Developer;IoT+%7C+Full-Stack+Web" alt="Typing Effect" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0E75B6&height=200&section=header&text=Dafa%20Rafi%20N.W&fontSize=40&animation=twinkling&fontColor=ffffff" width="100%" alt="Header Background" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi+👋,+I'm+Informatics+Student;Full-Stack+Web+Developer;IoT+&amp;+Network+Enthusiast" alt="Typing Effect" />
 </p>
 
 <p align="center">
@@ -11,7 +16,7 @@
 ### 🏆 Achievements
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=dapa102&theme=flat&column=7" alt="dapa102 trophies" width="100%" />
+    <img src="https://github-profile-trophy.vercel.app/?username=dapa102&theme=tokyonight&column=7" alt="dapa102 trophies" width="100%" />
   </a>
 </p>
 
@@ -76,16 +81,16 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=dapa102&show_icons=true&locale=en&theme=default" alt="dapa102 stats" height="195px" />
+      <img src="https://github-readme-stats.vercel.app/api?username=dapa102&show_icons=true&locale=en&theme=tokyonight" alt="dapa102 stats" height="195px" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dapa102&show_icons=true&locale=en&layout=compact&theme=default" alt="dapa102 top languages" height="195px" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dapa102&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="dapa102 top languages" height="195px" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <br/>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=dapa102&theme=default" alt="dapa102 streak" width="100%" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=dapa102&theme=tokyonight" alt="dapa102 streak" width="100%" />
     </td>
   </tr>
 </table>
