@@ -1,6 +1,6 @@
 <!-- HEADER ANIMATION & BACKGROUND -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0E75B6&height=200&section=header&text=Dafa%20Rafi%20N.W&fontSize=40&animation=twinkling&fontColor=ffffff" width="100%" alt="Header Background" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0E75B6&height=200&section=header&text=Dafa%20Rafi%20&fontSize=40&animation=twinkling&fontColor=ffffff" width="100%" alt="Header Background" />
 </p>
 
 <p align="center">
